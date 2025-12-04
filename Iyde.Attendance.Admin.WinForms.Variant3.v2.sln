@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Iyde.Attendance.Admin.WinForms.Variant3.v2", "Iyde.Attendance.Admin.WinForms.Variant3.v2.csproj", "{6C80300B-C3B3-FE6B-60AF-7AD9231DCEEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C80300B-C3B3-FE6B-60AF-7AD9231DCEEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C80300B-C3B3-FE6B-60AF-7AD9231DCEEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C80300B-C3B3-FE6B-60AF-7AD9231DCEEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C80300B-C3B3-FE6B-60AF-7AD9231DCEEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5A65F4F0-C923-4995-A842-1CB0BA10F559}
+	EndGlobalSection
+EndGlobal
