@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 
 namespace Iyde.Attendance.Admin.WinForms.Variant3.Models
@@ -15,7 +15,16 @@ namespace Iyde.Attendance.Admin.WinForms.Variant3.Models
         public int WorkedMinutes { get; set; }
         public DateTime? CheckIn { get; set; }
         public DateTime? CheckOut { get; set; }
+
+        public bool IsAutoCloced { get; set; }
         public string PlannedRange { get; set; } = string.Empty;
+
+
+        public string CheckOutDisplay =>
+        CheckOut == null ? "" :
+        IsAutoCloced
+            ? $"🟠 Avtomatik bağlanıb ({CheckOut:HH:mm})"
+            : CheckOut.Value.ToString("HH:mm");
     }
 
     public class DailyReportDto

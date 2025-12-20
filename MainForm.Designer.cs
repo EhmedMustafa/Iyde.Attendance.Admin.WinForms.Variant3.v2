@@ -17,158 +17,211 @@ namespace Iyde.Attendance.Admin.WinForms.Variant3
 
         private void InitializeComponent()
         {
-            this.txtSearch = new System.Windows.Forms.TextBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.dtFrom = new System.Windows.Forms.DateTimePicker();
-            this.dtTo = new System.Windows.Forms.DateTimePicker();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.cmbStore = new System.Windows.Forms.ComboBox();
-            this.label4 = new System.Windows.Forms.Label();
-            this.cmbStatus = new System.Windows.Forms.ComboBox();
-            this.label5 = new System.Windows.Forms.Label();
-            this.btnLoad = new System.Windows.Forms.Button();
-            this.grid = new System.Windows.Forms.DataGridView();
-            ((System.ComponentModel.ISupportInitialize)(this.grid)).BeginInit();
-            this.SuspendLayout();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            txtSearch = new TextBox();
+            label1 = new Label();
+            dtFrom = new DateTimePicker();
+            dtTo = new DateTimePicker();
+            label2 = new Label();
+            label3 = new Label();
+            cmbStore = new ComboBox();
+            label4 = new Label();
+            cmbStatus = new ComboBox();
+            label5 = new Label();
+            btnLoad = new Button();
+            grid = new DataGridView();
+            ((System.ComponentModel.ISupportInitialize)grid).BeginInit();
+            SuspendLayout();
             // 
             // txtSearch
             // 
-            this.txtSearch.Location = new System.Drawing.Point(12, 29);
-            this.txtSearch.Name = "txtSearch";
-            this.txtSearch.PlaceholderText = "İşçi adı...";
-            this.txtSearch.Size = new System.Drawing.Size(180, 23);
-            this.txtSearch.TabIndex = 0;
-            this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged);
+            txtSearch.BackColor = Color.White;
+            txtSearch.BorderStyle = BorderStyle.FixedSingle;
+            txtSearch.Font = new Font("Segoe UI", 10.5F);
+            txtSearch.ForeColor = Color.FromArgb(30, 50, 80);
+            txtSearch.Location = new Point(12, 29);
+            txtSearch.Name = "txtSearch";
+            txtSearch.PlaceholderText = "İşçi adı...";
+            txtSearch.Size = new Size(180, 26);
+            txtSearch.TabIndex = 11;
+            txtSearch.TextChanged += txtSearch_TextChanged;
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(12, 9);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(43, 15);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Axtarış:";
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI Semibold", 10F);
+            label1.ForeColor = Color.FromArgb(40, 80, 140);
+            label1.Location = new Point(12, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(55, 19);
+            label1.TabIndex = 10;
+            label1.Text = "Axtarış:";
             // 
             // dtFrom
             // 
-            this.dtFrom.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtFrom.Location = new System.Drawing.Point(210, 29);
-            this.dtFrom.Name = "dtFrom";
-            this.dtFrom.Size = new System.Drawing.Size(110, 23);
-            this.dtFrom.TabIndex = 2;
+            dtFrom.Font = new Font("Segoe UI", 10.5F);
+            dtFrom.Format = DateTimePickerFormat.Short;
+            dtFrom.Location = new Point(210, 29);
+            dtFrom.Name = "dtFrom";
+            dtFrom.Size = new Size(110, 26);
+            dtFrom.TabIndex = 9;
             // 
             // dtTo
             // 
-            this.dtTo.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtTo.Location = new System.Drawing.Point(326, 29);
-            this.dtTo.Name = "dtTo";
-            this.dtTo.Size = new System.Drawing.Size(110, 23);
-            this.dtTo.TabIndex = 3;
+            dtTo.Font = new Font("Segoe UI", 10.5F);
+            dtTo.Format = DateTimePickerFormat.Short;
+            dtTo.Location = new Point(326, 29);
+            dtTo.Name = "dtTo";
+            dtTo.Size = new Size(110, 26);
+            dtTo.TabIndex = 8;
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(210, 9);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(36, 15);
-            this.label2.TabIndex = 4;
-            this.label2.Text = "Tarix:";
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI Semibold", 10F);
+            label2.ForeColor = Color.FromArgb(40, 80, 140);
+            label2.Location = new Point(210, 9);
+            label2.Name = "label2";
+            label2.Size = new Size(42, 19);
+            label2.TabIndex = 7;
+            label2.Text = "Tarix:";
             // 
             // label3
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(326, 9);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(25, 15);
-            this.label3.TabIndex = 5;
-            this.label3.Text = "—";
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI Semibold", 10F);
+            label3.ForeColor = Color.FromArgb(40, 80, 140);
+            label3.Location = new Point(326, 9);
+            label3.Name = "label3";
+            label3.Size = new Size(23, 19);
+            label3.TabIndex = 6;
+            label3.Text = "—";
             // 
             // cmbStore
             // 
-            this.cmbStore.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbStore.FormattingEnabled = true;
-            this.cmbStore.Location = new System.Drawing.Point(454, 29);
-            this.cmbStore.Name = "cmbStore";
-            this.cmbStore.Size = new System.Drawing.Size(160, 23);
-            this.cmbStore.TabIndex = 4;
-            this.cmbStore.SelectedIndexChanged += new System.EventHandler(this.cmbStore_SelectedIndexChanged);
+            cmbStore.BackColor = Color.White;
+            cmbStore.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbStore.FlatStyle = FlatStyle.Flat;
+            cmbStore.Font = new Font("Segoe UI", 10.5F);
+            cmbStore.ForeColor = Color.FromArgb(30, 50, 80);
+            cmbStore.Location = new Point(454, 29);
+            cmbStore.Name = "cmbStore";
+            cmbStore.Size = new Size(160, 27);
+            cmbStore.TabIndex = 5;
+            cmbStore.SelectedIndexChanged += cmbStore_SelectedIndexChanged;
             // 
             // label4
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(454, 9);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(60, 15);
-            this.label4.TabIndex = 7;
-            this.label4.Text = "Mağaza:";
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI Semibold", 10F);
+            label4.ForeColor = Color.FromArgb(40, 80, 140);
+            label4.Location = new Point(454, 9);
+            label4.Name = "label4";
+            label4.Size = new Size(61, 19);
+            label4.TabIndex = 4;
+            label4.Text = "Mağaza:";
             // 
             // cmbStatus
             // 
-            this.cmbStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbStatus.FormattingEnabled = true;
-            this.cmbStatus.Location = new System.Drawing.Point(630, 29);
-            this.cmbStatus.Name = "cmbStatus";
-            this.cmbStatus.Size = new System.Drawing.Size(121, 23);
-            this.cmbStatus.TabIndex = 5;
-            this.cmbStatus.SelectedIndexChanged += new System.EventHandler(this.cmbStatus_SelectedIndexChanged);
+            cmbStatus.BackColor = Color.White;
+            cmbStatus.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbStatus.FlatStyle = FlatStyle.Flat;
+            cmbStatus.Font = new Font("Segoe UI", 10.5F);
+            cmbStatus.ForeColor = Color.FromArgb(30, 50, 80);
+            cmbStatus.Location = new Point(630, 29);
+            cmbStatus.Name = "cmbStatus";
+            cmbStatus.Size = new Size(121, 27);
+            cmbStatus.TabIndex = 3;
+            cmbStatus.SelectedIndexChanged += cmbStatus_SelectedIndexChanged;
             // 
             // label5
             // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(630, 9);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(48, 15);
-            this.label5.TabIndex = 9;
-            this.label5.Text = "Status:";
+            label5.AutoSize = true;
+            label5.Font = new Font("Segoe UI Semibold", 10F);
+            label5.ForeColor = Color.FromArgb(40, 80, 140);
+            label5.Location = new Point(630, 9);
+            label5.Name = "label5";
+            label5.Size = new Size(51, 19);
+            label5.TabIndex = 2;
+            label5.Text = "Status:";
             // 
             // btnLoad
             // 
-            this.btnLoad.Location = new System.Drawing.Point(770, 27);
-            this.btnLoad.Name = "btnLoad";
-            this.btnLoad.Size = new System.Drawing.Size(90, 27);
-            this.btnLoad.TabIndex = 6;
-            this.btnLoad.Text = "Yenilə";
-            this.btnLoad.UseVisualStyleBackColor = true;
-            this.btnLoad.Click += new System.EventHandler(this.btnLoad_Click);
+            btnLoad.BackColor = Color.FromArgb(0, 102, 204);
+            btnLoad.Cursor = Cursors.Hand;
+            btnLoad.FlatAppearance.BorderSize = 0;
+            btnLoad.FlatStyle = FlatStyle.Flat;
+            btnLoad.Font = new Font("Segoe UI Semibold", 10.5F);
+            btnLoad.ForeColor = Color.White;
+            btnLoad.Location = new Point(770, 27);
+            btnLoad.Name = "btnLoad";
+            btnLoad.Size = new Size(90, 30);
+            btnLoad.TabIndex = 1;
+            btnLoad.Text = "Yenilə";
+            btnLoad.UseVisualStyleBackColor = false;
+            btnLoad.Click += btnLoad_Click;
             // 
             // grid
             // 
-            this.grid.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.grid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.grid.Location = new System.Drawing.Point(12, 70);
-            this.grid.Name = "grid";
-            this.grid.RowTemplate.Height = 25;
-            this.grid.Size = new System.Drawing.Size(848, 368);
-            this.grid.TabIndex = 7;
+            grid.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            grid.BackgroundColor = Color.White;
+            grid.BorderStyle = BorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(225, 235, 245);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI Semibold", 10.5F);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(30, 50, 80);
+            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            grid.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            grid.ColumnHeadersHeight = 35;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.White;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.5F);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(30, 50, 80);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(200, 220, 240);
+            dataGridViewCellStyle2.SelectionForeColor = Color.Black;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            grid.DefaultCellStyle = dataGridViewCellStyle2;
+            grid.EnableHeadersVisualStyles = false;
+            grid.GridColor = Color.FromArgb(210, 220, 235);
+            grid.Location = new Point(12, 70);
+            grid.Name = "grid";
+            grid.RowHeadersVisible = false;
+            grid.RowTemplate.Height = 32;
+            grid.Size = new Size(927, 368);
+            grid.TabIndex = 0;
+            grid.CellContentClick += grid_CellContentClick;
+            grid.RowPostPaint += grid_RowPostPaint;
+            grid.RowPrePaint += grid_RowPrePaint;
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(872, 450);
-            this.Controls.Add(this.grid);
-            this.Controls.Add(this.btnLoad);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.cmbStatus);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.cmbStore);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.dtTo);
-            this.Controls.Add(this.dtFrom);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.txtSearch);
-            this.Name = "MainForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "İydə Attendance - Admin Panel (Variant 3)";
-            ((System.ComponentModel.ISupportInitialize)(this.grid)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
-
+            BackColor = Color.FromArgb(242, 246, 252);
+            ClientSize = new Size(951, 450);
+            Controls.Add(grid);
+            Controls.Add(btnLoad);
+            Controls.Add(label5);
+            Controls.Add(cmbStatus);
+            Controls.Add(label4);
+            Controls.Add(cmbStore);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(dtTo);
+            Controls.Add(dtFrom);
+            Controls.Add(label1);
+            Controls.Add(txtSearch);
+            Font = new Font("Segoe UI", 10.5F);
+            Name = "MainForm";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "İydə Attendance - Admin Panel (Variant 2 Professional Blue)";
+            ((System.ComponentModel.ISupportInitialize)grid).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
         }
+
 
         private System.Windows.Forms.TextBox txtSearch;
         private System.Windows.Forms.Label label1;
